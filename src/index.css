@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", Impact, "Arial Black", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #050505;
+    color: #f5f5f5;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Marquee animation for "o rap é compromisso" bottom ticker */
+@keyframes noise-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-noise-marquee {
+  display: flex;
+  width: max-content;
+  animation: noise-marquee 24s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-noise-marquee {
+    animation: none;
+  }
+}
+
+/* Analog film grain overlay for grainy B&W album artwork */
+.noise-film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.34'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+/* Subtle halftone dot matrix pattern */
+.noise-halftone {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.35) 1.25px, transparent 1.25px);
+  background-size: 6px 6px;
+}
+
+/* Monochrome gritty filter for album covers */
+.grainy-bw-img {
+  filter: grayscale(100%) contrast(1.22) brightness(0.95);
+  transition: filter 250ms cubic-bezier(0.16, 1, 0.3, 1), transform 350ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .grainy-bw-img {
+  filter: grayscale(100%) contrast(1.32) brightness(1.02);
+  transform: scale(1.04);
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e10600;
+}

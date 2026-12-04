@@ -1,0 +1,49 @@
+{
+  "sessionSecret": "cf25f5da6310f2e8065c1aecdd0b1fbe69409b3a0dc93fb3c114624782d43c89",
+  "users": [
+    {
+      "id": "usr-demo",
+      "name": "MC Convidado",
+      "email": "demo@noise.br",
+      "passwordSalt": "fa259fa269023f2baf8ed301479c82da",
+      "passwordHash": "2e1a90ec5ea22d37a3d5befe3f0d649efeff132f794de28033d9fc9b631ce2de8b61e4398038e509eba53f313ee3344f949a449500ff8df6e29fc7703d1c2017",
+      "likedTrackIds": [
+        "trk-01",
+        "trk-02",
+        "trk-03"
+      ],
+      "playlists": [
+        {
+          "id": "pl-demo-1",
+          "name": "Madrugada Brutal",
+          "trackIds": [
+            "trk-01",
+            "trk-04",
+            "trk-06"
+          ],
+          "createdAt": "2026-12-04T17:43:55.671Z"
+        }
+      ],
+      "createdAt": "2026-12-04T17:43:55.671Z"
+    },
+    {
+      "id": "usr-7b28a252",
+      "name": "MC Teste",
+      "email": "mc_1796406478613@noise.br",
+      "passwordSalt": "05db291c4832555d3669e0589a515658",
+      "passwordHash": "7f1f034599ba701bf242a0ca5ce885e0dd4dddcfcda6ce52456512c2a75cc44d5ae8f341710a4500058e6335c67e551d006339a15fa57ff4ca4831248b92bd64",
+      "likedTrackIds": [
+        "trk-01"
+      ],
+      "playlists": [
+        {
+          "id": "pl-30fce4fe",
+          "name": "Treino Brutal",
+          "trackIds": [],
+          "createdAt": "2026-12-04T17:48:12.555Z"
+        }
+      ],
+      "createdAt": "2026-12-04T17:47:58.906Z"
+    }
+  ]
+}

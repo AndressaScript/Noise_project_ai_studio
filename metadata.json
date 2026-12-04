@@ -1,0 +1,6 @@
+{
+  "name": "NOISE — Rap & Trap Streaming",
+  "description": "Plataforma de streaming de música focada em Rap e Trap Nacional e Internacional com visual brutalista preto, branco e vermelho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
